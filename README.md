@@ -112,3 +112,5 @@ directly. No generation credits are included.
 - Guidance for language models: <https://www.xyvideo.ai/llms.txt>
 
 Maintained by [@xyva-yuangui](https://github.com/xyva-yuangui).
+
+<!-- mcp-name: io.github.xyva-yuangui/xyva-facts-mcp -->
