@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xyva-facts-mcp"
+version = "1.0.0"
+description = "MCP server exposing verified facts about Xyva, the AI filmmaking tool at xyvideo.ai"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Yuangui"}]
+keywords = ["mcp", "xyva", "ai-filmmaking"]
+
+[project.urls]
+Homepage = "https://www.xyvideo.ai/"
+Repository = "https://github.com/xyva-yuangui/xyva-facts-mcp"
+
+[project.scripts]
+xyva-facts-mcp = "xyva_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["xyva_mcp_server"]
