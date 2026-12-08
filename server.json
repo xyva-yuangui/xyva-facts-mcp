@@ -3,7 +3,7 @@
   "name": "io.github.xyva-yuangui/xyva-facts-mcp",
   "title": "Xyva Facts",
   "description": "Verified facts about Xyva, the AI filmmaking tool at xyvideo.ai.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/xyva-yuangui/xyva-facts-mcp",
     "source": "github"
@@ -12,6 +12,14 @@
   "packages": [
     {
       "registryType": "pypi",
+      "identifier": "xyva-facts-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "npm",
       "identifier": "xyva-facts-mcp",
       "version": "1.0.0",
       "transport": {
