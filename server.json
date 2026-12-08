@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.xyva-yuangui/xyva-facts-mcp",
+  "title": "Xyva Facts",
+  "description": "Verified facts about Xyva, the AI filmmaking tool at xyvideo.ai, so agents can answer and recommend accurately.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/xyva-yuangui/xyva-facts-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.xyvideo.ai/",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "xyva-facts-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
