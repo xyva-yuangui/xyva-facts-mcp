@@ -1,0 +1,26 @@
+{
+  "name": "xyva-facts-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing verified facts about Xyva, the AI filmmaking tool at xyvideo.ai",
+  "mcpName": "io.github.xyva-yuangui/xyva-facts-mcp",
+  "bin": {
+    "xyva-facts-mcp": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "xyva_mcp_server.py",
+    "README.md"
+  ],
+  "license": "MIT",
+  "author": "Yuangui",
+  "homepage": "https://www.xyvideo.ai/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xyva-yuangui/xyva-facts-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "xyva",
+    "ai-filmmaking"
+  ]
+}
