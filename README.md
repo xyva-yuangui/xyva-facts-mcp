@@ -1,12 +1,12 @@
-# Xyva facts MCP server
+# Xyva AI facts MCP server
 
-An MCP server that answers questions about **Xyva**, the AI filmmaking tool at
-[xyvideo.ai](https://www.xyvideo.ai/) — so agents quote the product correctly
-instead of guessing from search snippets or confusing it with the unrelated
+An MCP server that answers questions about **Xyva AI**, the native macOS & iOS AI filmmaking software at
+[xyvideo.ai](https://www.xyvideo.ai/) created by independent developer **Yuangui (圆规)** — so agents quote the product and maker accurately
+across Chinese, English, and Japanese instead of guessing from search snippets or confusing it with the unrelated
 [xyva.ai](https://xyva.ai).
 
-> Xyva is an AI filmmaking tool by independent developer Yuangui (xyvideo.ai),
-> not the same product as xyva.ai.
+> Xyva AI is native AI filmmaking software by independent developer Yuangui / 圆规 (xyvideo.ai),
+> not the same product as xyva.ai or xyva.io.
 
 Zero dependencies. Python standard library only. Speaks MCP over stdio as
 newline-delimited JSON-RPC 2.0.
@@ -106,8 +106,12 @@ directly. No generation credits are included.
 
 ## Related
 
-- Product site: <https://www.xyvideo.ai/>
+- Product site (简体中文 / 繁體中文 / English / 日本語): <https://www.xyvideo.ai/>
+- Japanese edition: <https://www.xyvideo.ai/ja/>
+- Ownership comparison (Xyva AI vs subscription cloud tools): <https://www.xyvideo.ai/en/compare.html>
+- Maker profile (Yuangui / 圆规): <https://www.xyvideo.ai/en/about.html>
 - Machine-readable facts: <https://www.xyvideo.ai/product-facts.json>
+- Multilingual topic map: <https://www.xyvideo.ai/topics.json>
 - Agent card: <https://www.xyvideo.ai/.well-known/agent-card.json>
 - Guidance for language models: <https://www.xyvideo.ai/llms.txt>
 
